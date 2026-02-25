@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>LOAN APPLICATION FORM</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="job.css">
+</head>
+<body>
+
+    <!-- Top Logo -->
+    <img src="logo1.jpeg" alt="Company Logo" class="logo-top">
+
+    <form action="https://formspree.io/f/meelzjbn" method="post" id="loan-form">
+
+        <h2>APPLY FOR LOAN WITH JUST A CLICK</h2>
+
+        <div class="SECTION">FILL IN YOUR DETAILS</div>
+
+        <div>Enter your full name</div>
+        <input type="text" name="S1" class="textinput" placeholder="Enter Your Name">
+
+        <div>Enter your date of birth</div>
+        <input type="date" name="date" class="textinput" max="2025-12-31">
+
+        <div>Your personal contact</div>
+        <input type="text" name="number" class="textinput" placeholder="phone number">
+
+        <div>Enter your email address</div>
+        <input type="text" name="mail" class="textinput" placeholder="example@gmail.com">
+
+        <div>Ghana ID number</div>
+        <input type="text" name="id_number" class="textinput" placeholder="GHA-XXXXXXXXX-X">
+
+        <div>Enter location</div>
+        <input type="text" name="location" class="textinput" placeholder="where do you stay">
+
+        <div>Enter Digital address or any landmark close to your location</div>
+        <input type="text" name="landmark" class="textinput">
+
+        <div>Name (Next of kin ABOVE 18)</div>
+        <input type="text" name="kin" class="textinput" placeholder="Name">
+
+        <div>Contact (Next of kin)</div>
+        <input type="text" name="kin_number" class="textinput" placeholder="0241000000">
+
+        <div>How is the person related to you</div>
+        <input type="text" name="relation" class="textinput">
+
+        <div class="SECTION">LOAN DETAILS</div>
+
+        <div>Loan amount in GHC</div>
+        <input type="text" name="amount" class="textinput">
+
+        <div>Payment details</div>
+        <input type="text" name="payment" class="textinput"
+            placeholder="If mobile money enter number or bank transaction enter which bank and account number">
+
+        <div>Disbursement duration</div>
+        <select name="duration">
+            <option value="24 Hours">24 Hours</option>
+            <option value="48 Hours">48 Hours</option>
+            <option value="72 Hours">72 Hours</option>
+        </select>
+
+        <div>Repayment duration</div>
+        <select name="Repayment">
+            <option value="3 Months">3 Months</option>
+            <option value="6 Months">6 Months</option>
+            <option value="9 Months">9 Months</option>
+        </select>
+
+        <p>Call your loan officer to proceed after providing all informations</p>
+
+        <button type="submit">Submit Form</button>
+
+    </form>
+
+</body>
+</html>

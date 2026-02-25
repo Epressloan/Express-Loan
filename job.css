@@ -1,0 +1,164 @@
+/* ================= RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ================= BODY ================= */
+body {
+    background: linear-gradient(135deg, #065f46, #0f172a);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 15px;
+    min-height: 100vh;
+}
+
+/* ================= TOP LOGO ================= */
+.logo-top {
+    width: 180px;
+    margin-bottom: 20px;
+}
+
+/* ================= FORM CARD ================= */
+form {
+    background: #ffffff;
+    width: 100%;
+    max-width: 650px;
+    padding: 40px;
+    border-radius: 18px;
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.25);
+    animation: fadeIn 0.6s ease-in-out;
+
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+}
+
+/* ================= BACKGROUND WATERMARK LOGO ================= */
+form::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: url("logo2.jpeg") no-repeat center;
+    background-size: 280px;
+    opacity: 0.05;
+    z-index: -1;
+    animation: fadeLogo 6s infinite alternate ease-in-out;
+}
+
+/* ================= TITLE ================= */
+h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #065f46;
+    font-weight: 700;
+    font-size: 22px;
+}
+
+/* ================= SECTION HEADERS ================= */
+.SECTION {
+    margin-top: 30px;
+    margin-bottom: 15px;
+    padding: 12px 15px;
+    background: linear-gradient(90deg, #065f46, #059669);
+    color: #ffffff;
+    font-weight: 600;
+    border-radius: 8px;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+/* ================= LABEL TEXT ================= */
+form div {
+    margin-top: 18px;
+    font-size: 14px;
+    color: #334155;
+    font-weight: 500;
+}
+
+/* ================= INPUT FIELDS ================= */
+.textinput,
+select {
+    width: 100%;
+    padding: 13px;
+    margin-top: 7px;
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+    font-size: 14px;
+    transition: all 0.3s ease;
+    background: #f8fafc;
+}
+
+.textinput:focus,
+select:focus {
+    outline: none;
+    border-color: #059669;
+    background: #ffffff;
+    box-shadow: 0 0 0 4px rgba(5, 150, 105, 0.2);
+}
+
+/* ================= INFO TEXT ================= */
+p {
+    margin-top: 25px;
+    font-size: 13px;
+    color: #475569;
+    text-align: center;
+}
+
+/* ================= SUBMIT BUTTON ================= */
+button {
+    width: 100%;
+    padding: 15px;
+    margin-top: 25px;
+    background: linear-gradient(90deg, #059669, #065f46);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* ================= ANIMATIONS ================= */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeLogo {
+    from {
+        opacity: 0.03;
+        transform: scale(1);
+    }
+    to {
+        opacity: 0.08;
+        transform: scale(1.1);
+    }
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 500px) {
+    form {
+        padding: 25px;
+        border-radius: 14px;
+    }
+
+    h2 {
+        font-size: 18px;
+    }
+}
